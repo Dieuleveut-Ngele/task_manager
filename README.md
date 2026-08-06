@@ -18,7 +18,7 @@ dart --version
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/<ton-username>/task_manager.git
+git clone https://github.com/Dieuleveut-Ngele/task_manager.git
 cd task_manager
 dart pub get
 ```
